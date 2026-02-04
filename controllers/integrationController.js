@@ -1,6 +1,8 @@
 const User = require('../models/User');
 const axios = require('axios');
 
+
+
 exports.saveSettings = async (req, res) => {
     try {
         const { freshdeskDomain, freshdeskApiKey, hubspotAccessToken } = req.body;
